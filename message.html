@@ -1,90 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yubin Li | Contact</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
-  <link rel="icon" type="image/png" href="yubin.png">
+  <meta name="description" content="Contact Yubin Li in Seattle about software engineering opportunities and collaborations.">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="base.css">
-  <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="nav.css">
-  <link rel="stylesheet" href="sections.css"> 
+  <link rel="stylesheet" href="sections.css">
+  <script src="scripts.js" defer></script>
 </head>
-<body>
-  
-  <nav class="custom-nav">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="experiences.html">Experience</a></li>
-      <li><a href="resume.html">CV</a></li>
-      <li><a href="message.html" aria-current="page">Contact</a></li>
-    </ul>
-  </nav>
-
-  <section id="contact-section">
-    <div class="contact-container">
-      <h1 class="contact-title">Contact</h1>
-      <p class="contact-note">For project, internship, or collaboration inquiries, please use the form below or email me directly.</p>
-      <div class="message-container">
-        <form
-          id="contactForm"
-          action="https://formspree.io/f/xvgkbarg"
-          method="POST"
-          class="contact-form"
-        >
-          <div class="form-group">
-            <label class="form-label" for="name">Full Name</label>
-            <input
-              id="name"
-              class="form-input"
-              type="text"
-              name="name"
-              required
-              placeholder="Your full name"
-            />
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="email">Email</label>
-            <input
-              id="email"
-              class="form-input"
-              type="email"
-              name="email"
-              required
-              placeholder="your@email.com"
-            />
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="message">Message</label>
-            <textarea
-              id="message"
-              class="form-textarea"
-              name="message"
-              required
-              placeholder="Your message..."
-              rows="4"
-            ></textarea>
-          </div>
-
-          <input type="text" name="_gotcha" style="display: none" />
-
-          <button type="submit" class="submit-btn">
-            <i class="fas fa-paper-plane"></i> Send Message
-          </button>
-
-          <div id="statusMessage" class="status-message" style="display: none;"></div>
-        </form>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="index.html#home" aria-label="Yubin Li home"><img src="assets/monogram.svg" width="46" height="32" alt=""></a>
+      <div class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="message.html" aria-current="page">Contact</a>
       </div>
-    </div>
-  </section>
+      <a class="button resume-link" href="resume.html">Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+    </nav>
+  </header>
 
-  <footer>
-    <p>© 2026 Yubin Li.</p>
+  <main id="main" class="wrap">
+    <section class="inner contact" id="contact-section">
+      <div>
+        <div class="portrait">
+          <img src="11727570897_.pic.jpg" alt="Yubin Li" width="1440" height="1080">
+        </div>
+        <h1>Get in touch</h1>
+        <p>I’m open to software engineering roles and collaborations. Send me a message or email me directly.</p>
+        <a class="inline" href="mailto:li871668578@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg> li871668578@gmail.com</a>
+        <div class="actions">
+          <a class="social" href="https://github.com/yubin2005" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.15c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.39.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.19 3.2-1.19.64 1.6.24 2.78.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.71 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.16c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
+          <a class="social" href="https://www.linkedin.com/in/yubin-li-b91787273/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.4 8.1v10.5h3.3V9.1Zm1.65-5.3a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8ZM10 9.1v10.5h3.25v-5.2c0-1.37.26-2.7 1.98-2.7 1.7 0 1.72 1.56 1.72 2.78v5.12h3.25v-5.78c0-2.84-.6-5-3.9-5-1.57 0-2.62.86-3.06 1.68h-.05V9.1Z"/></svg></a>
+        </div>
+      </div>
+      <form id="contactForm" action="https://formspree.io/f/xvgkbarg" method="post">
+        <label>Full name
+          <input name="name" autocomplete="name" required placeholder="Your name">
+        </label>
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required placeholder="you@example.com">
+        </label>
+        <label>Message
+          <textarea name="message" rows="6" required placeholder="What would you like to discuss?"></textarea>
+        </label>
+        <input name="_gotcha" hidden tabindex="-1" autocomplete="off">
+        <button class="button" type="submit"><span>Send message</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        <p role="status" id="statusMessage"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Yubin Li</span>
+    <a class="inline" href="#home">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
   </footer>
-
-  <script src="scripts.js"></script>
 </body>
 </html>

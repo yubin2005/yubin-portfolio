@@ -1,50 +1,61 @@
-.custom-nav {
-  display: flex;
-  justify-content: flex-start;
-  max-width: 980px;
-  margin: 30px auto 0;
-  padding: 0 24px 14px;
-  border-bottom: 1px solid var(--rule);
-  font-family: Arial, Helvetica, sans-serif;
+.skip {
+  position: fixed;
+  top: -100px;
+  z-index: 3;
+  background: white;
+  padding: 10px;
+}
+.skip:focus { top: 10px; left: 10px; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: rgb(255 255 255 / 96%);
+  border-bottom: 1px solid var(--line);
 }
 
-.custom-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
+nav, .nav-links { display: flex; align-items: center; }
+nav { min-height: 82px; gap: clamp(24px, 3.3vw, 48px); }
+.brand { margin-right: auto; }
+.nav-links { gap: clamp(22px, 3vw, 40px); }
+.nav-links a {
+  color: var(--body);
+  position: relative;
+  padding: 10px 0;
+  font-size: .94rem;
+  font-weight: 525;
+  letter-spacing: -.014em;
 }
 
-.custom-nav ul li {
-  display: inline-block;
+.nav-links a:hover, .nav-links a[aria-current] { color: var(--accent); }
+.nav-links a[aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 3px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
 }
 
-.custom-nav ul li a {
-  text-decoration: none;
-  color: var(--muted);
-  font-size: 0.94rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  transition: color 0.2s ease;
-}
-
-.custom-nav ul li a:hover {
+.resume-link {
+  min-height: 40px;
+  padding-inline: 17px;
+  background: white;
+  border: 1px solid var(--border);
   color: var(--ink);
-  text-decoration: underline;
+  font-size: .91rem;
 }
 
-.custom-nav ul li a[aria-current="page"] {
-  color: var(--ink);
+.resume-link:hover, .resume-link[aria-current] {
+  background: #eef1f2;
+  color: var(--deep);
 }
 
-@media (max-width: 560px) {
-  .custom-nav {
-    margin-top: 20px;
-  }
-
-  .custom-nav ul {
-    gap: 12px 16px;
-  }
+@media (max-width: 760px) {
+  nav { flex-wrap: wrap; gap: 3px; padding: 12px 0 6px; }
+  .brand img { width: 39px; height: auto; }
+  .resume-link { min-height: 35px; font-size: .86rem; padding-inline: 13px; }
+  .nav-links { order: 1; width: 100%; gap: 0; justify-content: space-between; }
+  .nav-links a { font-size: clamp(.775rem, 3.6vw, .92rem); }
 }

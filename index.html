@@ -1,72 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Yubin Li</title>
-  <meta name="description" content="Yubin Li: Personal Website" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
-  <link rel="icon" type="image/png" href="yubin.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yubin Li | Software Engineer</title>
+  <meta name="description" content="Yubin Li is a Seattle-based software engineer working on web applications, applied AI, and computer vision. Explore experience, projects, and resume.">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="base.css">
-  <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="nav.css">
-  <link rel="stylesheet" href="sections.css"> 
-  
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="experiences.css">
+  <script src="scripts.js" defer></script>
 </head>
-<body>
-
-  <nav class="custom-nav">
-    <ul>
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="experiences.html">Experience</a></li>
-      <li><a href="resume.html">CV</a></li>
-      <li><a href="message.html">Contact</a></li>
-    </ul>
-  </nav>
-
-  <header id="home">
-    <div class="home-container">
-      <div class="text-content">
-        <h1>Yubin Li</h1>
-        <h2>Computer Science student, University of Washington</h2>
-        <p class="contact-line">Class of 2026 · Seattle, Washington · <a href="mailto:li871668578@gmail.com">li871668578@gmail.com</a></p>
-        <div class="social-links">
-          <a href="https://github.com/yubin2005" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-          <a href="https://www.linkedin.com/in/yubin-li-b91787273/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-          <a href="mailto:li871668578@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-        </div>
-        <hr />
-        <p class="bio-lead">
-          I am a computer science student at the University of Washington who is passionate about software engineering, artificial intelligence-powered tools, and developing real-world applications with solid user experience design.
-        </p>
-        <p>
-          My projects have involved web application development, computer vision research, and collaborative software development. Currently, I am seeking opportunities that will allow me to further develop my technical skills and contribute to useful products.
-        </p>
-        <div class="academic-list" aria-label="Profile details">
-          <div class="academic-item">
-            <span class="academic-label">Education</span>
-            <p>B.S. in Computer Science, University of Washington, expected Dec. 2026.</p>
-          </div>
-          <div class="academic-item">
-            <span class="academic-label">Interests</span>
-            <p>Software engineering, applied AI, computer vision, and human-centered web applications.</p>
-          </div>
-          <div class="academic-item">
-            <span class="academic-label">Upcoming</span>
-            <p>Software Engineer Intern at Amazon Web Services (AWS), Summer 2026.</p>
-          </div>
-        </div>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#home" aria-label="Yubin Li home"><img src="assets/monogram.svg" width="46" height="32" alt=""></a>
+      <div class="nav-links">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="message.html">Contact</a>
       </div>
-      <div class="image-content">
-        <img src="11727570897_.pic.jpg" alt="Yubin Li" class="profile-pic"/>
-      </div>
-    </div>
+      <a class="button resume-link" href="resume.html">Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+    </nav>
   </header>
 
-  <footer>
-    <p>© 2026 Yubin Li.</p>
-  </footer>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <h1 id="name">Yubin Li</h1>
+      <div class="byline">
+        <p>Software Engineer</p>
+        <span class="inline"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg> Seattle, WA</span>
+      </div>
+      <p class="intro">I’m Yubin Li, a Computer Science student at the University of Washington. Previously, I interned on the EC2 team at AWS, working on large-scale data processing and distributed systems. I enjoy building scalable, reliable infrastructure and understanding how things work under the hood.</p>
+      <div class="actions">
+        <a class="button" href="message.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2ZM3 6l9 7 9-7"/></svg> Get in touch</a>
+        <a class="social" href="https://github.com/yubin2005" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.15c-3.24.71-3.92-1.37-3.92-1.37-.53-1.35-1.29-1.7-1.29-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.39.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.19 3.2-1.19.64 1.6.24 2.78.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.46-2.71 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.16c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
+        <a class="social" href="https://www.linkedin.com/in/yubin-li-b91787273/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.4 8.1v10.5h3.3V9.1Zm1.65-5.3a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8ZM10 9.1v10.5h3.25v-5.2c0-1.37.26-2.7 1.98-2.7 1.7 0 1.72 1.56 1.72 2.78v5.12h3.25v-5.78c0-2.84-.6-5-3.9-5-1.57 0-2.62.86-3.06 1.68h-.05V9.1Z"/></svg></a>
+      </div>
+      <div class="profile-photo">
+        <img src="11727570897_.pic.jpg" width="1440" height="1080" alt="Yubin Li" fetchpriority="high">
+      </div>
+    </section>
 
-  <script src="scripts.js"></script>
+    <section id="experience" class="block">
+      <div class="heading">
+        <h2>Experience</h2>
+        <a class="inline" href="experiences.html">View details <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="jobs">
+        <article class="job">
+          <img class="emblem" src="assets/aws.svg" alt="" width="52" height="52">
+          <div>
+            <h3>Amazon Web Services</h3>
+            <p>Software Development Engineer Intern</p>
+          </div>
+          <div class="job-meta">
+            <span>Jun 2026 – Sep 2026</span>
+            <span>Seattle, WA</span>
+          </div>
+        </article>
+        <article class="job">
+          <img class="emblem" src="hcp.png" alt="" width="52" height="52">
+          <div>
+            <h3>Husky Coding Project</h3>
+            <p>Software Engineer</p>
+          </div>
+          <div class="job-meta">
+            <span>Oct 2025 – Jun 2026</span>
+            <span>Seattle, WA</span>
+          </div>
+        </article>
+        <article class="job">
+          <img class="emblem" src="assets/shoreline.svg" alt="" width="52" height="52">
+          <div>
+            <h3>Shoreline Community College</h3>
+            <p>Undergraduate Researcher</p>
+          </div>
+          <div class="job-meta">
+            <span>Sep 2023 – Jun 2024</span>
+            <span>Shoreline, WA</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="block">
+      <div class="heading">
+        <h2>Selected projects</h2>
+        <a class="inline" href="experiences.html#projects">Screenshots <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="projects">
+        <a class="project" href="https://devpost.com/software/speaktex" target="_blank" rel="noopener">
+          <h3>SpeakTex <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></h3>
+          <p>Speak an equation to see it in LaTeX. Across 100+ tests, conversion took less than three seconds on average.</p>
+          <span>React · Python · AWS</span>
+        </a>
+        <a class="project" href="https://github.com/yubin2005/AutoSquatCounter-main" target="_blank" rel="noopener">
+          <h3>Auto Squat Counter <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></h3>
+          <p>A webcam tracks knee angles, counts reps, and gives live feedback on squat depth. You can export each workout as a CSV file.</p>
+          <span>Python · OpenCV · MediaPipe</span>
+        </a>
+        <a class="project" href="https://github.com/yubin2005/Rhythmix" target="_blank" rel="noopener">
+          <h3>Rhythmix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></h3>
+          <p>Upload your music and describe your mood to get a personalized playlist. Firebase keeps your library in sync across devices.</p>
+          <span>React · Gemini API · Firebase</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Yubin Li</span>
+    <a class="inline" href="#home">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
 </html>

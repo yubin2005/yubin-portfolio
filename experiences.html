@@ -1,132 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yubin Li | Experience</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="icon" type="image/png" href="yubin.png">
-    <link rel="stylesheet" href="base.css">
-    <link rel="stylesheet" href="layout.css">
-    <link rel="stylesheet" href="nav.css">
-    <link rel="stylesheet" href="sections.css"> 
-    <link rel="stylesheet" href="experiences.css"> 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yubin Li | Experience</title>
+  <meta name="description" content="Engineering experience, machine learning research, and education at the University of Washington.">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="experiences.css">
+  <script src="scripts.js" defer></script>
 </head>
-
-<body>
-    <nav class="custom-nav">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="experiences.html" aria-current="page">Experience</a></li>
-            <li><a href="resume.html">CV</a></li>
-            <li><a href="message.html">Contact</a></li>
-        </ul>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="index.html#home" aria-label="Yubin Li home"><img src="assets/monogram.svg" width="46" height="32" alt=""></a>
+      <div class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="#experience" aria-current="page">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="message.html">Contact</a>
+      </div>
+      <a class="button resume-link" href="resume.html">Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
     </nav>
+  </header>
 
-    <main>
-      <section id="experience" class="work-section">
-        <h2 class="work-heading">Experience</h2>
-        <div class="timeline">
-          <div class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="timeline-text">
-              <p class="timeline-meta">Incoming Summer 2026 · Amazon Web Services (AWS)</p>
-              <h3 class="timeline-role">Software Engineer Intern</h3>
-            </div>
+  <main id="main" class="wrap">
+    <section class="inner" id="experience">
+      <h1>Experience</h1>
+      <div class="jobs">
+        <article class="job">
+          <img class="emblem" src="assets/aws.svg" alt="" width="52" height="52">
+          <div>
+            <h2>Amazon Web Services</h2>
+            <p>Software Development Engineer Intern</p>
           </div>
-          <div class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="timeline-text">
-              <p class="timeline-meta">Oct. 2025 - Present · Husky Coding Project</p>
-              <h3 class="timeline-role">Software Engineer</h3>
-            </div>
+          <div class="job-meta">
+            <span>Jun 2026 – Sep 2026</span>
+            <span>Seattle, WA</span>
           </div>
-          <div class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="timeline-text">
-              <p class="timeline-meta">Sep. 2023 - Jun. 2024 · Shoreline Community College</p>
-              <h3 class="timeline-role">Undergraduate Researcher</h3>
-            </div>
+        </article>
+        <article class="job">
+          <img class="emblem" src="hcp.png" alt="" width="52" height="52">
+          <div>
+            <h2>Husky Coding Project</h2>
+            <p>Software Engineer</p>
           </div>
-        </div>
-      </section>
+          <div class="job-meta">
+            <span>Oct 2025 – Jun 2026</span>
+            <span>Seattle, WA</span>
+          </div>
+          <p class="description">I built a Python pipeline to collect market data and store it in Amazon S3. I connected AWS Lambda to SageMaker so the app could return confidence scores for upward and downward price movements.</p>
+        </article>
+        <article class="job">
+          <img class="emblem" src="assets/shoreline.svg" alt="" width="52" height="52">
+          <div>
+            <h2>Shoreline Community College</h2>
+            <p>Undergraduate Researcher</p>
+          </div>
+          <div class="job-meta">
+            <span>Sep 2023 – Jun 2024</span>
+            <span>Shoreline, WA</span>
+          </div>
+          <p class="description">I used Python to compare predictions across demographic groups in the COMPAS dataset. I co-authored a literature review on bias in machine learning and presented our findings at the UW Undergraduate Research Symposium.</p>
+        </article>
+      </div>
+    </section>
 
-      <section id="projects" class="work-section">
-        <h2 class="work-heading">Projects</h2>
-        <div class="work-grid">
+    <section class="block education">
+      <h2>Education</h2>
+      <h3>University of Washington</h3>
+      <p>B.S. in Computer Science · Sep 2024 – Mar 2027</p>
+      <p>Dean’s List · Seattle, WA</p>
+    </section>
 
-          <a href="https://devpost.com/software/speaktex?ref_content=user-portfolio&amp;ref_feature=in_progress"
-            class="work-card"
-            target="_blank"
-            rel="noopener"
-          >
-            <div class="card-content">
-              <img
-                src="speaktex.png"
-                alt="SpeakTex preview"
-                class="work-thumb"
-              />
-              <div class="text-block">
-                <h3 class="work-name">SpeakTex</h3>
-                <p class="work-desc">
-                  A web app that transforms spoken math expressions into <strong>LaTeX code</strong> and renders them in <strong>real time</strong> from natural speech.
-                </p>
-              </div>
-            </div>
-          </a>
+    <section class="block" id="projects">
+      <div class="heading">
+        <h2>Projects</h2>
+        <a class="inline" href="https://github.com/yubin2005?tab=repositories" target="_blank" rel="noopener">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="projects gallery">
+        <a class="inline" href="https://devpost.com/software/speaktex" target="_blank" rel="noopener">
+          <img src="speaktex.png" alt="" loading="lazy">
+          <span>SpeakTex <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+        </a>
+        <a class="inline" href="https://github.com/yubin2005/AutoSquatCounter-main" target="_blank" rel="noopener">
+          <img src="myself.png" alt="" loading="lazy">
+          <span>Auto Squat Counter <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+        </a>
+        <a class="inline" href="https://github.com/yubin2005/Rhythmix" target="_blank" rel="noopener">
+          <img src="Rhythmix.png" alt="" loading="lazy">
+          <span>Rhythmix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
 
-      
-          <a href="https://github.com/yubin2005/AutoSquatCounter-main"
-            class="work-card"
-            target="_blank"
-            rel="noopener"
-          >
-            <div class="card-content">
-              <img
-                src="myself.png"
-                alt="Auto Squat Counter preview"
-                class="work-thumb"
-              />
-              <div class="text-block">
-                <h3 class="work-name">Auto Squat Counter</h3>
-                <p class="work-desc">
-                  Real-time squat detection and rep counting using <strong>MediaPipe</strong>, <strong>OpenCV</strong>,
-                  and custom angle-tracking logic.
-                </p>
-              </div>
-            </div>
-          </a>
-      
-          <a href="https://github.com/yubin2005/Rhythmix"
-            class="work-card"
-            target="_blank"
-            rel="noopener"
-          >
-            <div class="card-content">
-              <img
-                src="Rhythmix.png"
-                alt="Rhythmix UI preview"
-                class="work-thumb"
-              />
-              <div class="text-block">
-                <h3 class="work-name">Rhythmix</h3>
-                <p class="work-desc">
-                  An <strong>Gemini API</strong> music web app built on <strong>Firebase</strong> that lets users upload MP3s, search by mood, and instantly generate personalized playlists.
-                </p>
-              </div>
-            </div>
-          </a>
-      
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <p>© 2026 Yubin Li.</p>
-    </footer>
-
-    <script src="scripts.js"></script>
+  <footer class="wrap">
+    <span>© 2026 Yubin Li</span>
+    <a class="inline" href="#home">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
-
 </html>

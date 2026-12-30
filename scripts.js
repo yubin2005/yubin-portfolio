@@ -1,51 +1,72 @@
-document.addEventListener("DOMContentLoaded", function () {
-    
-    // Contact form handler
-    const contactForm = document.getElementById("contactForm");
-    if (contactForm) {
-        const statusMessage = document.getElementById("statusMessage");
-        const submitBtn = contactForm.querySelector("button[type='submit']");
+const form = document.getElementById("contactForm");
 
-        contactForm.addEventListener("submit", async (e) => {
-            e.preventDefault();
+if (form) {
+  const status = document.getElementById("statusMessage");
+  const button = form.querySelector("button");
+  const label = button.querySelector("span");
 
-            const originalBtnHTML = submitBtn.innerHTML;
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> Sending...`;
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (button.disabled) return;
 
-            try {
-                const response = await fetch(contactForm.action, {
-                    method: "POST",
-                    body: new FormData(contactForm),
-                    headers: { "Accept": "application/json" }
-                });
+    button.disabled = true;
+    label.textContent = "Sending…";
+    status.textContent = "";
+    status.classList.remove("error");
 
-                const responseText = await response.text();
-                let data;
-                try {
-                    data = JSON.parse(responseText);
-                } catch {
-                    data = {};
-                }
-
-                if (response.status >= 200 && response.status < 400) {
-                    statusMessage.className = "status-message success";
-                    statusMessage.innerHTML = `<i class="fas fa-check-circle"></i> Message sent successfully!`;
-                    contactForm.reset();
-                } else {
-                    throw new Error(data.error || `Server responded with status: ${response.status}`);
-                }
-            } catch (error) {
-                statusMessage.className = "status-message error";
-                statusMessage.innerHTML = `<i class="fas fa-exclamation-triangle"></i> Error: ${error.message}`;
-            } finally {
-                statusMessage.style.display = "block";
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = originalBtnHTML;
-                setTimeout(() => {
-                    statusMessage.style.display = "none";
-                }, 5000);
-            }
-        });
+    try {
+      const response = await fetch(form.action, {
+        method: form.method,
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout?.(15000),
+      });
+      if (!response.ok) throw new Error("Submission failed");
+      form.reset();
+      status.textContent = "Thanks for reaching out! Your message was sent.";
+    } catch {
+      status.classList.add("error");
+      status.textContent = "I couldn’t confirm delivery. Please try again or email me directly.";
+    } finally {
+      button.disabled = false;
+      label.textContent = "Send message";
     }
-});
+  });
+}
+
+// Keep the active link in sync with the visible section when scrolling on the homepage.
+if (document.querySelector(".hero")) {
+  const links = document.querySelectorAll('.nav-links a[href^="#"]');
+  const sections = Array.from(links, (link) => document.querySelector(link.hash));
+  const header = document.querySelector(".site-header");
+  let current = -1;
+
+  function updateNavigation() {
+    const nearBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    const offset = header.offsetHeight + 60;
+    let active = 0;
+    sections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= offset) active = index;
+    });
+    if (nearBottom) {
+      // On tall screens several anchors can share the same scroll position.
+      const target = sections.findIndex((section) => "#" + section.id === location.hash);
+      if (target >= 0 && sections[target].getBoundingClientRect().top >= header.offsetHeight) {
+        active = target;
+      } else if (window.scrollY > 0) {
+        active = sections.length - 1;
+      }
+    }
+    if (active === current) return;
+    current = active;
+    links.forEach((link, index) => {
+      if (index === active) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  }
+
+  window.addEventListener("scroll", updateNavigation, { passive: true });
+  window.addEventListener("resize", updateNavigation);
+  window.addEventListener("hashchange", updateNavigation);
+  updateNavigation();
+}
